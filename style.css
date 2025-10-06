@@ -1,0 +1,30 @@
+body { 
+  display:flex; 
+  flex-direction:column; 
+  align-items:center; 
+  background:#222; 
+  color:#fff; 
+  font-family:sans-serif; 
+  margin:0; 
+  height:100vh;
+}
+video { 
+  transform:scaleX(-1); 
+  border:2px solid #fff; 
+}
+canvas { 
+  position:absolute; 
+  top:0; 
+  left:0; 
+}
+#status { 
+  position:absolute; 
+  top:10px; 
+  font-size:1.5em; 
+  color:yellow; 
+}
+#output { 
+  margin-top:520px; 
+  font-size:1.5em; 
+  text-align:center; 
+}
